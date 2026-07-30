@@ -1,0 +1,26 @@
+# Core scientific stack
+# NOTE: gwfast pins numpy<=1.26.4, jax<=0.4.30 and astropy~6.0 — use a
+# dedicated virtual environment.
+numpy<=1.26.4
+scipy>=1.14
+astropy~=6.0.0
+pandas
+matplotlib
+jax<=0.4.30
+
+# GW analysis
+pycbc
+gwfast
+
+# Notebooks
+jupyter
+ipykernel
+
+# Optional: H.264/VP9 encoding of the animation (LSD_animation.ipynb).
+# Without it the notebook still writes the animated .webp and .gif.
+imageio-ffmpeg
+
+# GLoW (extended lenses, ray tracing, wave optics) is installed from source:
+#   git clone https://github.com/miguelzuma/GLoW_public ../glow
+#   pip install "setuptools<80" && (cd ../glow && pip install . --no-build-isolation)
+# Requires the GNU Scientific Library (GSL) for the compiled C modules.
