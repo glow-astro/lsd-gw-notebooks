@@ -12,6 +12,9 @@ jax<=0.4.30
 pycbc
 gwfast
 
+# Wave-optics mismatch of Fig. 7 (only for STEP=calc in fig_tmin_window.py)
+mpmath
+
 # Notebooks
 jupyter
 ipykernel
